@@ -1,0 +1,9 @@
+streamlit
+langchain
+langgraph
+google-generativeai
+python-dotenv
+sympy
+requests
+duckduckgo-search
+sqlalchemy
